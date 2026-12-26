@@ -4,7 +4,7 @@ I’m a computer science student at Saint Joseph University in Beirut, Lebanon. 
 
 ## Team projects
 
-### SnapPick
+### [SnapPick](https://github.com/alich770/SnapPick)
 
 **Final-year project · PostgreSQL and Entity Framework Core**
 
@@ -15,11 +15,11 @@ Two database decisions helped keep parcel records reliable.
 - **Pickup codes.** I added a unique index on unused PINs so two parcels awaiting collection can’t share a code.
 - **Audit trail.** I recorded who changed a parcel, when it changed and the values before and after the edit. I excluded pickup codes and password hashes from the audit log.
 
-### [Appointment Organizer](https://github.com/omar-zebiane/AppointmentOrganizer)
+### [Appointment Organizer](https://github.com/alich770/AppointmentOrganizer)
 
 **Android · Kotlin and WorkManager**
 
-I built the [reminder feature](https://github.com/omar-zebiane/AppointmentOrganizer/tree/main/app/src/main/java/com/example/appointmentorganizer/reminder). When someone changes an appointment time, WorkManager replaces the old reminder. Before sending a notification, the app checks that the appointment is still scheduled.
+I built the [reminder feature](https://github.com/alich770/AppointmentOrganizer/tree/main/app/src/main/java/com/example/appointmentorganizer/reminder). When someone changes an appointment time, WorkManager replaces the old reminder. Before sending a notification, the app checks that the appointment is still scheduled.
 
 ## Selected projects
 
